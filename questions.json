@@ -1,0 +1,154 @@
+{
+  "Lungs": [
+    {
+      "q": "What is the main job of the lungs?",
+      "choices": [
+        "Pump blood",
+        "Exchange oxygen and carbon dioxide",
+        "Break down food",
+        "Send electrical signals"
+      ],
+      "answer": 1,
+      "fact": "With each breath, your lungs take in oxygen and release carbon dioxide.",
+      "tip": "Health tip: Breathe through your nose and stay active to keep lungs strong."
+    },
+    {
+      "q": "What tiny air sacs in the lungs trade gases with blood?",
+      "choices": [
+        "Alveoli",
+        "Villi",
+        "Nephrons",
+        "Bronchi"
+      ],
+      "answer": 0,
+      "fact": "Alveoli are like clusters of bubbles—huge surface area for gas exchange.",
+      "tip": "Health tip: Avoid smoke and pollution when you can."
+    },
+    {
+      "q": "Which muscle helps pull air into the lungs when it contracts?",
+      "choices": [
+        "Biceps",
+        "Diaphragm",
+        "Quadriceps",
+        "Deltoid"
+      ],
+      "answer": 1,
+      "fact": "The diaphragm flattens to create negative pressure so air flows in.",
+      "tip": "Health tip: Try belly-breathing to relax your body."
+    }
+  ],
+  "Heart": [
+    {
+      "q": "What is the heart’s main job?",
+      "choices": [
+        "Control thoughts",
+        "Pump blood around the body",
+        "Digest food",
+        "Make hormones"
+      ],
+      "answer": 1,
+      "fact": "Your heart pumps oxygen-rich blood to all your cells.",
+      "tip": "Health tip: Daily movement helps keep your heart strong."
+    },
+    {
+      "q": "What vessels carry blood AWAY from the heart?",
+      "choices": [
+        "Veins",
+        "Capillaries",
+        "Arteries",
+        "Nerves"
+      ],
+      "answer": 2,
+      "fact": "Arteries have thick, elastic walls to handle pressure from the heart.",
+      "tip": "Health tip: Limit salty snacks to support healthy blood pressure."
+    },
+    {
+      "q": "Which side of the heart pumps blood to the body?",
+      "choices": [
+        "Left side",
+        "Right side",
+        "Both sides do the same job",
+        "Neither side"
+      ],
+      "answer": 0,
+      "fact": "The left ventricle is the strongest chamber; it pumps to the whole body.",
+      "tip": "Health tip: Sleep and stress management help your heart, too."
+    }
+  ],
+  "Digestive": [
+    {
+      "q": "What is the main job of the digestive system?",
+      "choices": [
+        "Move muscles",
+        "Break down food for energy and nutrients",
+        "Control emotions",
+        "Fight infections"
+      ],
+      "answer": 1,
+      "fact": "Digestion turns big food molecules into smaller ones your body can use.",
+      "tip": "Health tip: Eat fiber (fruits & veggies) and drink water."
+    },
+    {
+      "q": "Where does MOST nutrient absorption happen?",
+      "choices": [
+        "Mouth",
+        "Stomach",
+        "Small intestine",
+        "Large intestine"
+      ],
+      "answer": 2,
+      "fact": "The small intestine has villi that increase surface area for absorption.",
+      "tip": "Health tip: Chew slowly—digestion starts in the mouth."
+    },
+    {
+      "q": "Which organ makes bile that helps digest fats?",
+      "choices": [
+        "Liver",
+        "Pancreas",
+        "Spleen",
+        "Kidney"
+      ],
+      "answer": 0,
+      "fact": "Bile breaks fat into tiny droplets so enzymes can work.",
+      "tip": "Health tip: Balanced meals with healthy fats support digestion."
+    }
+  ],
+  "Brain": [
+    {
+      "q": "What is the brain’s main job?",
+      "choices": [
+        "Pump blood",
+        "Control the body and process information",
+        "Filter blood",
+        "Store bile"
+      ],
+      "answer": 1,
+      "fact": "The brain receives signals, makes decisions, and sends commands.",
+      "tip": "Health tip: Sleep strengthens memory and learning."
+    },
+    {
+      "q": "Which part of the nervous system carries signals between brain and body?",
+      "choices": [
+        "Spinal cord and nerves",
+        "Alveoli",
+        "Villi",
+        "Aorta"
+      ],
+      "answer": 0,
+      "fact": "The spinal cord is like a superhighway for nerve signals.",
+      "tip": "Health tip: Wear helmets and seatbelts to protect your nervous system."
+    },
+    {
+      "q": "Which lobe helps with thinking and decision-making?",
+      "choices": [
+        "Frontal lobe",
+        "Occipital lobe",
+        "Temporal lobe",
+        "Parietal lobe"
+      ],
+      "answer": 0,
+      "fact": "The frontal lobe helps with planning, attention, and self-control.",
+      "tip": "Health tip: Practice focus with short, regular study sessions."
+    }
+  ]
+}

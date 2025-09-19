@@ -1,0 +1,24 @@
+Advanced Body Systems Game — How to Play
+
+Goal
+— Learn how the lungs, heart, digestive system, and brain keep you alive — while scoring points!
+
+How It Works
+1) Choose a body system.
+2) Answer 3 questions. Each correct answer = +10 points.
+3) After each question, read a short science fact and a health tip.
+4) Finish all systems to see your total score and a badge.
+
+Controls
+— Type the number of your answer, then press Enter.
+— Type 'q' at any time to quit to the main menu.
+
+Win Condition
+— 70+ points = ⭐ Body Systems Pro
+— 40–69 points = 👍 On Your Way
+— <40 points = 🌱 Starter Scientist (try again!)
+
+Teacher Notes
+— Edit questions.json to add/change questions.
+— You can add more systems or questions. Keep the 'answer' index correct (0-based).
+— Great as a station activity or quick formative check.
